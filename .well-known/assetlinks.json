@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.dosse.falar",
+        "sha256_cert_fingerprints": ["57:AF:3E:21:21:1E:F5:84:F7:57:F0:AF:C2:BF:BF:51:BD:1A:49:09:27:D3:54:5E:25:0F:4A:86:AD:13:58:21"]
+      }
+    }]
